@@ -4,7 +4,7 @@
 - 作成したenvironment（仮想環境）をVSCodeに適用（Launch）
 - Windowsの環境変数設定（作成したenvironmentが優先的に指定されるように）
 
-### VSCodeおすすめ拡張機能
+## VSCodeおすすめ拡張機能
 
 - Python（必須）
 - Indent-Rainbow（インデント毎に色付け）
